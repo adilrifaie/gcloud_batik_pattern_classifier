@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!app/
+app/*
+!app/main.py
+!static/
+!static/**
+!model/
+model/*
+!model/labels.json
+!model/cultural_info.json
+!model/model.onnx
+!model/model.onnx.data
+**/__pycache__/

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 174">
+<defs>
+  <g id="petal">
+    <path d="M0-8C-4-16-20-27-16-42Q-15-48-10-51Q-6-58 0-61Q6-58 10-51Q15-48 16-42C20-27 4-16 0-8" fill="currentColor" stroke="#faf9f5" stroke-width="1.6"/>
+    <path d="M0-15Q-20-39 0-54Q20-39 0-15Z" fill="none" stroke="#fff9eb" stroke-width="2.4" stroke-linecap="round" stroke-dasharray=".15 4.4"/>
+    <path d="M0-18Q-11-36 0-46Q11-36 0-18" fill="#fff8e9"/>
+    <path d="M0-19Q-5-29 0-38Q5-29 0-19" fill="#d99a49"/>
+  </g>
+  <g id="flower">
+    <use xlink:href="#petal" transform="rotate(0)"/>
+    <use xlink:href="#petal" transform="rotate(45)"/>
+    <use xlink:href="#petal" transform="rotate(90)"/>
+    <use xlink:href="#petal" transform="rotate(135)"/>
+    <use xlink:href="#petal" transform="rotate(180)"/>
+    <use xlink:href="#petal" transform="rotate(225)"/>
+    <use xlink:href="#petal" transform="rotate(270)"/>
+    <use xlink:href="#petal" transform="rotate(315)"/>
+    <circle r="15" fill="#fff8e9"/><circle r="12.5" fill="#be7436"/>
+    <circle r="9" stroke="#fff7df" stroke-width="3" stroke-linecap="round" stroke-dasharray=".2 4.5" fill="none"/>
+    <circle r="5" fill="#263973" stroke="#fff8e9" stroke-width="1.7"/>
+  </g>
+  <g id="leaf">
+    <path d="M0 0Q1-24 19-32T46-50Q48-10 0 0" fill="currentColor" stroke="#faf9f5" stroke-width="1.6"/>
+    <path d="M1-1Q16-24 42-43M6-8L8-21M12-15L15-27M19-21L22-30M7-7L19-9M14-14L28-16M22-21L36-23" fill="none" stroke="#faf9f5" stroke-width="1.2"/>
+  </g>
+  <g id="sprig">
+    <path d="M0 0Q29-21 39-63" fill="none" stroke="currentColor" stroke-width="2"/>
+    <use xlink:href="#leaf" transform="translate(17 -17) rotate(-55) scale(.52)"/>
+    <use xlink:href="#leaf" transform="translate(19 -16) rotate(46) scale(.58)"/>
+    <use xlink:href="#leaf" transform="translate(31 -37) rotate(-44) scale(.45)"/>
+    <use xlink:href="#leaf" transform="translate(32 -37) rotate(34) scale(.48)"/>
+    <use xlink:href="#leaf" transform="translate(37 -53) rotate(-6) scale(.45)"/>
+  </g>
+</defs>
+<g fill="none" stroke="#374b80" stroke-width="2">
+  <path d="M8 133C105 145 98 19 205 77S344 149 389 43M68 116Q91 93 118 112Q144 133 164 123M241 81Q224 38 263 30T342 54"/>
+  <path d="M20 147C112 145 107 35 202 91S341 172 395 58M106 63Q125 32 182 40" stroke="#c27f3e" stroke-dasharray=".1 6.5" stroke-width="3.1" stroke-linecap="round"/>
+  <path d="M105 84Q75 32 50 66C38 88 68 95 69 77Q69 69 61 72M270 106C298 81 329 109 319 124S292 124 303 116"/>
+</g>
+<g color="#36518a">
+  <use xlink:href="#sprig" transform="translate(153 58) rotate(-92) scale(.84)"/>
+  <use xlink:href="#sprig" transform="translate(225 77) rotate(-23) scale(.94)"/>
+  <use xlink:href="#sprig" transform="translate(310 130) rotate(76) scale(.85)"/>
+  <use xlink:href="#leaf" transform="translate(55 124) rotate(-54) scale(.75)"/>
+  <use xlink:href="#leaf" transform="translate(76 111) rotate(53) scale(.68)"/>
+  <use xlink:href="#leaf" transform="translate(289 31) rotate(16) scale(.68)"/>
+  <use xlink:href="#leaf" transform="translate(139 123) rotate(130) scale(.83)"/>
+  <use xlink:href="#leaf" transform="translate(280 121) rotate(114) scale(.88)"/>
+</g>
+<g color="#b87235">
+  <use xlink:href="#leaf" transform="translate(31 132) rotate(-76) scale(.5)"/>
+  <use xlink:href="#leaf" transform="translate(265 31) rotate(-54) scale(.47)"/>
+  <use xlink:href="#leaf" transform="translate(319 90) rotate(54) scale(.64)"/>
+  <use xlink:href="#flower" transform="translate(110 84) rotate(-18) scale(.51)"/>
+  <use xlink:href="#flower" transform="translate(274 62) rotate(-8) scale(.36)"/>
+</g>
+<use xlink:href="#flower" transform="translate(193 102) rotate(12) scale(1.12)" color="#263e73"/>
+<use xlink:href="#flower" transform="translate(338 62) rotate(12) scale(.7)" color="#385793"/>
+<g fill="#c58235"><circle cx="83" cy="48" r="3"/><circle cx="144" cy="33" r="4"/><circle cx="198" cy="18" r="3"/><circle cx="277" cy="95" r="4"/><circle cx="112" cy="137" r="3"/><circle cx="62" cy="76" r="3"/><circle cx="386" cy="35" r="3"/></g>
+</svg>
